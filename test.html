@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English–Vietnamese Consonants & Clusters | Cozy Pastel ELT Guide</title>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-soft: #faf8f5;
+      --text: #2d3142;
+      --text-muted: #646b7f;
+      --border: #ebe5dc;
+
+      /* Fresh Pastel Palette (No Neon!) */
+      --sky-bg: #e8f4fd;
+      --sky-bd: #bae0f7;
+      --sky-tx: #1e6091;
+
+      --mint-bg: #e6f7f1;
+      --mint-bd: #b6e8d7;
+      --mint-tx: #1b6b54;
+
+      --peach-bg: #fff0e5;
+      --peach-bd: #ffd3b6;
+      --peach-tx: #a84a20;
+
+      --rose-bg: #ffeef2;
+      --rose-bd: #ffc9d6;
+      --rose-tx: #a63452;
+
+      --lavender-bg: #f3effd;
+      --lavender-bd: #d9cdf8;
+      --lavender-tx: #5b4398;
+
+      --butter-bg: #fef8e2;
+      --butter-bd: #f7e3a1;
+      --butter-tx: #8c6514;
+
+      --accent: #6b7fd7;
+      --accent-soft: #eef0fb;
+      --shadow-sm: 0 4px 14px rgba(84, 72, 58, 0.06);
+      --shadow-md: 0 10px 26px rgba(84, 72, 58, 0.09);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Nunito", "Quicksand", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 8% 4%, #eef6ff 0%, transparent 32%),
+        radial-gradient(circle at 92% 10%, #fff0f4 0%, transparent 28%),
+        radial-gradient(circle at 50% 60%, #f1fbf7 0%, transparent 40%),
+        var(--bg);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    /* Soft pastel scroll bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 4px;
+      width: 0%;
+      z-index: 999;
+      background: linear-gradient(90deg, #9ec5f8, #b4a7f5, #f6b8c6, #a8e6cf);
+      border-radius: 0 4px 4px 0;
+    }
+
+    .ipa {
+      font-family: "Lucida Sans Unicode", "DejaVu Sans", Consolas, monospace;
+      background: var(--lavender-bg);
+      color: var(--lavender-tx);
+      border: 1px solid var(--lavender-bd);
+      padding: 1px 7px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.9em;
+      white-space: nowrap;
+      display: inline-block;
+    }
+
+    /* Sticky Topbar - Mobile Friendly */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 253, 248, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .brand-pill {
+      background: var(--lavender-bg);
+      color: var(--lavender-tx);
+      border: 1px solid var(--lavender-bd);
+      font-size: 0.72rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+
+    /* Horizontal swipeable nav on mobile */
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      max-width: 100%;
+      padding: 2px 0;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      text-decoration: none;
+      white-space: nowrap;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: all 0.16s ease;
+    }
+    .nav-links a:hover {
+      background: var(--sky-bg);
+      color: var(--sky-tx);
+      border-color: var(--sky-bd);
+    }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 18px 16px 64px;
+    }
+
+    /* Pastel Hero Card */
+    .hero {
+      background: linear-gradient(135deg, #eef6ff 0%, #f5f0ff 52%, #fff1f5 100%);
+      border: 2px solid #e6e1f7;
+      border-radius: 28px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.95fr;
+      gap: 20px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--lavender-bd);
+      color: var(--lavender-tx);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.45rem, 3.4vw, 2.25rem);
+      line-height: 1.22;
+      color: #25283d;
+    }
+    .hero p {
+      margin: 0 0 18px;
+      color: var(--text-muted);
+      font-size: 0.97rem;
+    }
+    .hero-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .hero-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 15px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.84rem;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .hero-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-art {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 38px;
+      scroll-margin-top: 84px;
+    }
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .section-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .tag-sky { background: var(--sky-bg); color: var(--sky-tx); border: 1px solid var(--sky-bd); }
+    .tag-peach { background: var(--peach-bg); color: var(--peach-tx); border: 1px solid var(--peach-bd); }
+    .tag-mint { background: var(--mint-bg); color: var(--mint-tx); border: 1px solid var(--mint-bd); }
+    .tag-lavender { background: var(--lavender-bg); color: var(--lavender-tx); border: 1px solid var(--lavender-bd); }
+    .tag-rose { background: var(--rose-bg); color: var(--rose-tx); border: 1px solid var(--rose-bd); }
+
+    .section h2 {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.5vw, 1.62rem);
+      color: var(--text);
+    }
+    .section-lead {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      max-width: 780px;
+    }
+
+    /* Cards & Responsive Grids */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+
+    /* Callouts */
+    .callout {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1.5px solid;
+      margin: 14px 0;
+    }
+    .c-sky { background: var(--sky-bg); border-color: var(--sky-bd); color: var(--sky-tx); }
+    .c-mint { background: var(--mint-bg); border-color: var(--mint-bd); color: var(--mint-tx); }
+    .c-butter { background: var(--butter-bg); border-color: var(--butter-bd); color: var(--butter-tx); }
+    .c-rose { background: var(--rose-bg); border-color: var(--rose-bd); color: var(--rose-tx); }
+    .c-lavender { background: var(--lavender-bg); border-color: var(--lavender-bd); color: var(--lavender-tx); }
+    .c-peach { background: var(--peach-bg); border-color: var(--peach-bd); color: var(--peach-tx); }
+    .callout-title { font-weight: 800; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+    .callout p { margin: 0; color: var(--text); font-size: 0.93rem; }
+
+    /* Sound Cards */
+    .sound-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .sound-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .sound-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .sound-badge {
+      font-size: 1.45rem;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 14px;
+      font-family: "Lucida Sans Unicode", "DejaVu Sans", monospace;
+    }
+    .speak-btn {
+      border: 1px solid var(--sky-bd);
+      background: var(--sky-bg);
+      color: var(--sky-tx);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 36px;
+      transition: all 0.15s ease;
+    }
+    .speak-btn:hover { background: #d6ecfb; transform: scale(1.03); }
+    .sound-title { font-weight: 800; font-size: 0.86rem; color: var(--text); margin-bottom: 4px; }
+    .sound-desc { font-size: 0.85rem; color: var(--text-muted); margin: 0 0 10px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 5px 9px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+    .chip:hover { background: var(--lavender-bg); border-color: var(--lavender-bd); }
+
+    /* Accordion Notes with Cute Cartoon Illustrations */
+    .note-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .note-header {
+      width: 100%;
+      border: none;
+      background: var(--surface);
+      padding: 15px 18px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .note-header:hover { background: var(--surface-soft); }
+    .note-num {
+      width: 32px; height: 32px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+    .note-card.is-collapsed .note-body { display: none; }
+    .note-card.is-collapsed .chev { transform: rotate(-90deg); }
+    .chev { transition: transform 0.2s ease; color: var(--text-muted); }
+    .note-body { padding: 4px 18px 18px; border-top: 1px dashed var(--border); }
+
+    .note-layout {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px;
+      align-items: center;
+      margin-top: 12px;
+    }
+    .cartoon-box {
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .cartoon-caption {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+    .pair-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    /* Tabs */
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tab-btn {
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      padding: 9px 15px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      cursor: pointer;
+      min-height: 40px;
+      transition: all 0.16s ease;
+    }
+    .tab-btn.active {
+      background: var(--lavender-bg);
+      color: var(--lavender-tx);
+      border-color: var(--lavender-bd);
+    }
+    .tab-panel { display: none; animation: fadeUp 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Mobile-First Transfer Cards (replaces cramped horizontal tables!) */
+    .transfer-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .transfer-item {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .transfer-arrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    /* Input Enhancement */
+    .passage-box {
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      font-size: 1.04rem;
+      line-height: 2.05;
+    }
+    .enh-token {
+      padding: 2px 6px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-block;
+      line-height: 1.45;
+      transition: transform 0.14s ease;
+    }
+    .enh-token:hover { transform: scale(1.04); }
+    .hl-inter-s .enh-token[data-cat="inter-s"] {
+      background: var(--butter-bg); color: var(--butter-tx);
+      border-bottom: 2.5px solid #e6be53; font-weight: 800;
+    }
+    .hl-final-s .enh-token[data-cat="final-s"] {
+      background: var(--rose-bg); color: var(--rose-tx);
+      border-bottom: 2.5px solid #e98ca2; font-weight: 800;
+    }
+    .hl-th .enh-token[data-cat="th"] {
+      background: var(--lavender-bg); color: var(--lavender-tx);
+      border-bottom: 2.5px solid #b8a3f0; font-weight: 800;
+    }
+    .hl-stops .enh-token[data-cat="stops"] {
+      background: var(--mint-bg); color: var(--mint-tx);
+      border-bottom: 2.5px solid #7fd4b8; font-weight: 800;
+    }
+    .enh-inspector {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1.5px dashed var(--lavender-bd);
+      min-height: 68px;
+    }
+
+    /* Practice Lab */
+    .quiz-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 12px;
+    }
+    .opt-btn {
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      padding: 11px 14px;
+      border-radius: 14px;
+      text-align: left;
+      cursor: pointer;
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--text);
+      min-height: 44px;
+      transition: all 0.15s ease;
+    }
+    .opt-btn:hover:not(:disabled) { background: var(--sky-bg); border-color: var(--sky-bd); }
+    .opt-btn.correct { background: var(--mint-bg); border-color: var(--mint-bd); color: var(--mint-tx); }
+    .opt-btn.wrong { background: var(--rose-bg); border-color: var(--rose-bd); color: var(--rose-tx); }
+    .feedback-box {
+      margin-top: 10px;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      display: none;
+    }
+    .feedback-box.show { display: block; }
+
+    .drill-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 15px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      margin-bottom: 10px;
+    }
+    .drill-input {
+      padding: 9px 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 16px; /* Prevents iOS zoom */
+      width: 155px;
+      max-width: 100%;
+      outline: none;
+    }
+    .drill-input:focus { border-color: #8ea1e8; }
+    .drill-input.ok { border-color: var(--mint-bd); background: var(--mint-bg); color: var(--mint-tx); }
+    .drill-input.bad { border-color: var(--rose-bd); background: var(--rose-bg); color: var(--rose-tx); }
+
+    .chain-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+    .chain-step {
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text);
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 42px;
+    }
+    .chain-step.active {
+      background: var(--sky-bg);
+      color: var(--sky-tx);
+      border-color: var(--sky-bd);
+    }
+
+    .btn-primary {
+      background: #6b7fd7;
+      color: #fff;
+      border: none;
+      padding: 11px 18px;
+      border-radius: 14px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      min-height: 44px;
+      box-shadow: 0 4px 12px rgba(107, 127, 215, 0.25);
+    }
+    .btn-primary:hover { background: #5a6ec8; }
+    .btn-soft {
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      min-height: 42px;
+    }
+
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--mint-bg);
+      color: var(--mint-tx);
+      border: 1.5px solid var(--mint-bd);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    #audio-toast {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #2d3142;
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 200;
+      max-width: 90vw;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    #audio-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    svg { max-width: 100%; height: auto; }
+
+    .footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Mobile Breakpoints */
+    @media (max-width: 920px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: 1fr; }
+      .transfer-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 14px 12px 56px; }
+      .hero { padding: 20px 16px; border-radius: 22px; }
+      .hero-pills { grid-template-columns: 1fr; }
+      .grid-4, .grid-2, .quiz-options { grid-template-columns: 1fr; }
+      .note-layout { grid-template-columns: 1fr; }
+      .card { padding: 16px; border-radius: 18px; }
+      .drill-input { width: 100%; }
+      .topbar-inner { padding: 8px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-pill">ELT · ENGL801</span>
+        <span>Cozy Phonology Studio</span>
+      </div>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#overview">Overview</a>
+        <a href="#consonants">1. Consonants</a>
+        <a href="#clusters">2. Clusters</a>
+        <a href="#transfer">3. Transfer (VI↔EN)</a>
+        <a href="#input">4. Input Lab</a>
+        <a href="#practice">5. Practice</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero Section with Cute Mascot -->
+    <section class="hero" id="overview">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">🌸 Contrastive Linguistics · Swan &amp; Smith (1987)</div>
+          <h1>English &amp; Vietnamese Consonants and Consonant Clusters</h1>
+          <p>
+            A friendly, visual ELT guide exploring key pronunciation contrasts, playful classroom examples,
+            <strong>Positive Transfer bridges</strong>, <strong>Bidirectional Interference (VI ↔ EN)</strong>,
+            <strong>Input Enhancement</strong>, and an interactive <strong>Practice Lab</strong>.
+          </p>
+          <div class="hero-pills">
+            <a class="hero-pill" href="#consonants">🗣️ 8 Tricky Consonants &amp; 5 Notes</a>
+            <a class="hero-pill" href="#clusters">🚂 Cluster &amp; Missing -s Fixes</a>
+            <a class="hero-pill" href="#transfer">🌉 Two-Way Transfer (VI ↔ EN)</a>
+            <a class="hero-pill" href="#practice">🎯 Input Reader &amp; Practice Lab</a>
+          </div>
+        </div>
+
+        <!-- Cute Hero Cartoon Mascot -->
+        <div class="hero-art">
+          <svg width="260" height="220" viewBox="0 0 260 220" aria-label="Cute smiling speech mascot with headphones">
+            <!-- Soft pastel halo -->
+            <circle cx="130" cy="112" r="88" fill="#ffffff" fill-opacity="0.75" stroke="#d9cdf8" stroke-width="3"/>
+            <!-- Cute floating sparkles -->
+            <circle cx="46" cy="54" r="7" fill="#ffd3b6"/>
+            <circle cx="215" cy="48" r="9" fill="#bae0f7"/>
+            <circle cx="212" cy="172" r="6" fill="#b6e8d7"/>
+            <!-- Headphones -->
+            <path d="M62 112 C62 62, 198 62, 198 112" fill="none" stroke="#8ea1e8" stroke-width="9" stroke-linecap="round"/>
+            <rect x="48" y="96" width="22" height="40" rx="11" fill="#ffc9d6" stroke="#a63452" stroke-width="2"/>
+            <rect x="190" y="96" width="22" height="40" rx="11" fill="#ffc9d6" stroke="#a63452" stroke-width="2"/>
+            <!-- Cute round cloud-buddy body -->
+            <rect x="72" y="72" width="116" height="96" rx="46" fill="#fff8e7" stroke="#e2cdb0" stroke-width="2.5"/>
+            <!-- Rosy cheeks -->
+            <ellipse cx="94" cy="126" rx="10" ry="6" fill="#ffc9d6"/>
+            <ellipse cx="166" cy="126" rx="10" ry="6" fill="#ffc9d6"/>
+            <!-- Cute eyes -->
+            <circle cx="104" cy="110" r="6.5" fill="#2d3142"/>
+            <circle cx="102" cy="108" r="2.2" fill="#fff"/>
+            <circle cx="156" cy="110" r="6.5" fill="#2d3142"/>
+            <circle cx="154" cy="108" r="2.2" fill="#fff"/>
+            <!-- Cute tongue / smile -->
+            <path d="M117 128 Q130 142 143 128" fill="none" stroke="#2d3142" stroke-width="3" stroke-linecap="round"/>
+            <path d="M124 134 Q130 144 136 134" fill="#ff9eb5"/>
+            <!-- Little speech bubble badge -->
+            <rect x="80" y="168" width="100" height="30" rx="14" fill="#e6f7f1" stroke="#b6e8d7" stroke-width="2"/>
+            <text x="130" y="188" text-anchor="middle" font-size="12" font-weight="800" fill="#1b6b54">/θ/ · /str/ · /tʰ/</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reading Synthesis -->
+    <section class="section" style="margin-bottom: 28px;">
+      <div class="callout c-sky" style="margin:0;">
+        <div class="callout-title">📖 Source Reading Recap (Swan &amp; Smith, 1987 — Consonants &amp; Clusters)</div>
+        <p>
+          The Vietnamese consonant system differs sharply from English and shows wide dialect variation. Learners often struggle with
+          <span class="ipa">/f, θ, ð, z, ʃ, ʒ, tʃ, dʒ/</span>, a bilabial equivalent for <span class="ipa">/f/</span>, unexploded final stops
+          <span class="ipa">/p, t, k/</span> in all contexts, pre-voiced initial <span class="ipa">m, b</span>, unaspirated initial <span class="ipa">t</span>
+          (confused with <span class="ipa">/d/</span>) versus strongly aspirated Vietnamese <span class="ipa">th /tʰ/</span> (mapped onto English <span class="ipa">/θ, ð/</span>),
+          and lax guttural initial <span class="ipa">g</span>. Because Vietnamese lacks true consonant clusters, learners persistently omit
+          <strong>inter-consonantal <em>s</em></strong> (<em>'abtrak'</em> for <em>abstract</em>, <em>'kaptn'</em> for <em>capstan</em>) and <strong>final <em>s</em> after a consonant</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- PART 1: CONSONANTS -->
+    <section class="section" id="consonants">
+      <div class="section-head">
+        <div>
+          <span class="section-tag tag-lavender">Part 1 · Segmentals</span>
+          <h2>8 Challenging Consonants &amp; The 5 Core Contrastive Notes</h2>
+          <p class="section-lead">Tap any 🔊 button or example word to hear English pronunciation and discover practical teaching tricks.</p>
+        </div>
+      </div>
+
+      <div class="grid-4" id="sound-grid"></div>
+
+      <!-- Dialect Variation Card -->
+      <div class="callout c-butter" style="margin-top:18px;">
+        <div class="callout-title">🗺️ Mind the Dialects! Northern · Central · Southern Vietnamese</div>
+        <div class="grid-3" style="margin-top:10px;">
+          <div class="card" style="padding:14px;">
+            <strong style="color:var(--sky-tx);">🌿 Northern (Hanoi)</strong>
+            <p style="margin:6px 0 0; font-size:0.86rem;">
+              <strong>Plus:</strong> Has natural <span class="ipa">/z/</span> (<em>d, gi, r</em>) and labiodental <span class="ipa">/f/</span> (<em>ph</em>).<br />
+              <strong>Watch out:</strong> Often merges <em>s/x</em>, making <em>she</em> sound like <em>see</em> (<span class="ipa">/ʃ/ → /s/</span>).
+            </p>
+          </div>
+          <div class="card" style="padding:14px;">
+            <strong style="color:var(--peach-tx);">☀️ Central Vietnam</strong>
+            <p style="margin:6px 0 0; font-size:0.86rem;">
+              <strong>Plus:</strong> Many areas keep clear <em>s/x</em> and <em>tr/ch</em> contrasts.<br />
+              <strong>Watch out:</strong> Regional tension or glottal habits can weaken voiced final fricatives (<span class="ipa">/z, ʒ/</span>).
+            </p>
+          </div>
+          <div class="card" style="padding:14px;">
+            <strong style="color:var(--mint-tx);">🥥 Southern (Ho Chi Minh City)</strong>
+            <p style="margin:6px 0 0; font-size:0.86rem;">
+              <strong>Plus:</strong> Retroflex <em>s</em> <span class="ipa">/ʂ/</span> helps notice English <span class="ipa">/ʃ/</span>.<br />
+              <strong>Watch out:</strong> Pronounces <em>d, gi</em> as <span class="ipa">/j/</span> (<em>zoo → you</em>) and sometimes <span class="ipa">/v/ → /j/</span>.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Notes Expanded with Cute Cartoons -->
+      <h3 style="margin: 24px 0 12px;">Cute Visual Guide to the 5 Textbook Notes</h3>
+
+      <!-- Note 1 -->
+      <div class="note-card">
+        <button class="note-header" onclick="toggleNote(this)">
+          <span style="display:flex; align-items:center; gap:10px;">
+            <span class="note-num" style="background:var(--peach-bg); color:var(--peach-tx);">1</span>
+            <span>Bilabial Equivalent to <span class="ipa">/f/</span> (Lips-only vs. Teeth-on-Lip)</span>
+          </span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="note-body">
+          <div class="note-layout">
+            <div class="cartoon-box">
+              <svg width="140" height="105" viewBox="0 0 140 105" aria-label="Cute bunny teeth on lower lip for /f/">
+                <circle cx="70" cy="52" r="44" fill="#fff0e5"/>
+                <!-- cute bunny ears -->
+                <ellipse cx="52" cy="18" rx="9" ry="16" fill="#fff" stroke="#ffd3b6" stroke-width="2"/>
+                <ellipse cx="88" cy="18" rx="9" ry="16" fill="#fff" stroke="#ffd3b6" stroke-width="2"/>
+                <!-- eyes -->
+                <circle cx="55" cy="46" r="4" fill="#2d3142"/>
+                <circle cx="85" cy="46" r="4" fill="#2d3142"/>
+                <!-- teeth touching lip -->
+                <rect x="60" y="60" width="9" height="9" rx="2" fill="#fff" stroke="#646b7f" stroke-width="1.5"/>
+                <rect x="71" y="60" width="9" height="9" rx="2" fill="#fff" stroke="#646b7f" stroke-width="1.5"/>
+                <ellipse cx="70" cy="73" rx="18" ry="6" fill="#ff9eb5"/>
+                <!-- cute little breeze -->
+                <path d="M96 68 Q112 64 118 70" fill="none" stroke="#8ecae6" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M98 76 Q114 76 122 80" fill="none" stroke="#8ecae6" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              <span class="cartoon-caption">Bunny-teeth + gentle blow!</span>
+            </div>
+            <div>
+              <p style="margin-top:0;">
+                <strong>Reading Note:</strong> <em>"The closest Vietnamese equivalent to /f/ is bilabial."</em> Some speakers realize Vietnamese <em>ph</em> with both lips (<span class="ipa">[ɸ]</span>) or even <span class="ipa">/p/</span> instead of touching upper teeth to the lower lip.
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Classroom Tip:</strong> Teach the <em>"Bunny-Teeth Breeze"</em>—have students rest their top teeth gently on the inside of their bottom lip and blow air continuously to distinguish <em>fan</em> from <em>pan</em>!
+              </p>
+              <div class="pair-bar">
+                <span><strong>Minimal Pairs:</strong> <em>fan vs. pan</em> · <em>coffee vs. copy</em> · <em>fine vs. pine</em></span>
+                <button class="speak-btn" onclick="speakPair('fan', 'pan')">🔊 Compare fan / pan</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note 2 -->
+      <div class="note-card">
+        <button class="note-header" onclick="toggleNote(this)">
+          <span style="display:flex; align-items:center; gap:10px;">
+            <span class="note-num" style="background:var(--butter-bg); color:var(--butter-tx);">2</span>
+            <span>Unexploded Final Stops <span class="ipa">/p, t, k/</span> in All Contexts</span>
+          </span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="note-body">
+          <div class="note-layout">
+            <div class="cartoon-box">
+              <svg width="140" height="105" viewBox="0 0 140 105" aria-label="Cute sealed mouth vs tiny puff cloud">
+                <circle cx="70" cy="54" r="42" fill="#fef8e2"/>
+                <circle cx="55" cy="46" r="4" fill="#2d3142"/>
+                <circle cx="85" cy="46" r="4" fill="#2d3142"/>
+                <ellipse cx="46" cy="56" rx="6" ry="3.5" fill="#ffc9d6"/>
+                <ellipse cx="94" cy="56" rx="6" ry="3.5" fill="#ffc9d6"/>
+                <!-- tiny puff -->
+                <circle cx="70" cy="64" r="5" fill="#2d3142"/>
+                <circle cx="96" cy="64" r="7" fill="#fff" stroke="#bae0f7" stroke-width="2"/>
+                <circle cx="111" cy="59" r="5" fill="#fff" stroke="#bae0f7" stroke-width="2"/>
+                <text x="104" y="84" text-anchor="middle" font-size="10" font-weight="800" fill="#1e6091">tiny pop!</text>
+              </svg>
+              <span class="cartoon-caption">Light pop, NO "-uh" vowel!</span>
+            </div>
+            <div>
+              <p style="margin-top:0;">
+                <strong>Reading Note:</strong> Vietnamese final stops (like in <em>lớp, tốt, học</em>) are always unreleased <span class="ipa">[p̚, t̚, k̚]</span>. Using unreleased stops everywhere in English makes <em>cap / cat / back</em> hard to tell apart and blocks natural linking.
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Classroom Tip:</strong> Teach a <em>tiny air pop</em> before pauses or vowels (<em>Pick it up!</em>), while keeping the first stop naturally unreleased before another stop (<em>football</em>). Warn against adding an extra vowel (<em>"cat-uh"</em>).
+              </p>
+              <div class="pair-bar">
+                <span><strong>Practice:</strong> <em>cap / cat / back</em> · <em>Stop it!</em> · <em>Pick it up!</em></span>
+                <button class="speak-btn" onclick="speak('cap, cat, back. Pick it up!')">🔊 Hear Release</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note 3 -->
+      <div class="note-card">
+        <button class="note-header" onclick="toggleNote(this)">
+          <span style="display:flex; align-items:center; gap:10px;">
+            <span class="note-num" style="background:var(--rose-bg); color:var(--rose-tx);">3</span>
+            <span>Pre-Voiced Initial Bilabials <span class="ipa">m</span> and <span class="ipa">b</span></span>
+          </span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="note-body">
+          <div class="note-layout">
+            <div class="cartoon-box">
+              <svg width="140" height="105" viewBox="0 0 140 105" aria-label="Cute humming bee warning against pre-voicing">
+                <circle cx="70" cy="56" r="38" fill="#ffeef2"/>
+                <!-- cute bee stripes & wings -->
+                <ellipse cx="44" cy="34" rx="14" ry="9" fill="#e8f4fd" stroke="#bae0f7" stroke-width="2"/>
+                <ellipse cx="96" cy="34" rx="14" ry="9" fill="#e8f4fd" stroke="#bae0f7" stroke-width="2"/>
+                <circle cx="58" cy="52" r="4" fill="#2d3142"/>
+                <circle cx="82" cy="52" r="4" fill="#2d3142"/>
+                <path d="M60 66 Q70 72 80 66" fill="none" stroke="#2d3142" stroke-width="2.5" stroke-linecap="round"/>
+                <text x="70" y="20" text-anchor="middle" font-size="10" font-weight="800" fill="#a63452">"mmm-b" ❌ → "b!" ✓</text>
+              </svg>
+              <span class="cartoon-caption">Open lips right on beat!</span>
+            </div>
+            <div>
+              <p style="margin-top:0;">
+                <strong>Reading Note:</strong> In Vietnamese, initial <em>m</em> and <em>b</em> (often implosive <span class="ipa">[ɓ]</span>) start vocal-cord vibration <em>before</em> the lips open, making English <em>boy</em> or <em>big</em> sound slightly "gulped" (<em>"m-boy"</em>).
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Classroom Tip:</strong> Have learners press their lips softly without humming in the throat first, then release outward right as voicing begins: <em>big boy, blue bus, my baby</em>.
+              </p>
+              <div class="pair-bar">
+                <span><strong>Clean Onsets:</strong> <em>big boy</em> · <em>baby bear</em> · <em>morning bus</em></span>
+                <button class="speak-btn" onclick="speak('big boy, baby bear, morning bus')">🔊 Listen</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note 4 -->
+      <div class="note-card">
+        <button class="note-header" onclick="toggleNote(this)">
+          <span style="display:flex; align-items:center; gap:10px;">
+            <span class="note-num" style="background:var(--sky-bg); color:var(--sky-tx);">4</span>
+            <span>The <span class="ipa">t</span> vs. <span class="ipa">th /tʰ/</span> vs. <span class="ipa">/θ, ð/</span> Mix-Up</span>
+          </span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="note-body">
+          <div class="note-layout">
+            <div class="cartoon-box">
+              <svg width="150" height="115" viewBox="0 0 150 115" aria-label="Cute character blowing a tissue paper for aspirated t">
+                <rect x="6" y="6" width="138" height="103" rx="16" fill="#e8f4fd"/>
+                <!-- smiling face on left -->
+                <circle cx="46" cy="58" r="26" fill="#fff8e7" stroke="#e2cdb0" stroke-width="2"/>
+                <circle cx="40" cy="52" r="3.2" fill="#2d3142"/>
+                <circle cx="53" cy="52" r="3.2" fill="#2d3142"/>
+                <circle cx="58" cy="64" r="3.5" fill="#ff9eb5"/>
+                <!-- flying tissue -->
+                <path d="M84 36 L118 32 Q126 55 110 74 L86 68 Z" fill="#ffffff" stroke="#bae0f7" stroke-width="2"/>
+                <path d="M64 62 Q76 58 84 62" fill="none" stroke="#6b7fd7" stroke-width="2.5" stroke-linecap="round"/>
+                <text x="75" y="98" text-anchor="middle" font-size="10" font-weight="800" fill="#1e6091">VI "th" [tʰ] → EN "tea"!</text>
+              </svg>
+              <span class="cartoon-caption">Tissue jumps on [tʰ]!</span>
+            </div>
+            <div>
+              <p style="margin-top:0;">
+                <strong>Reading Note:</strong> Vietnamese initial <em>t</em> (e.g. <em>ta, tô</em>) is unaspirated, so English <em>ten/tea</em> can sound like <em>den/D</em>. Meanwhile, Vietnamese <em>th</em> (<span class="ipa">/tʰ/</span>) is strongly aspirated, so learners mistakenly use it for English <em>th</em> (<span class="ipa">/θ, ð/</span> in <em>think/this</em>).
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Positive Transfer Trick:</strong> Borrow Vietnamese <em>th</em> (<em>thỏ, tháng</em>) for English initial <strong>/t/</strong> (<em>tie, ten, tea</em>)! For English <strong>th</strong> (<span class="ipa">/θ, ð/</span>), peek the tongue tip gently between the teeth and blow steadily.
+              </p>
+              <div class="pair-bar">
+                <span><strong>Triple Duel:</strong> <em>tie /tʰaɪ/</em> vs. <em>die /daɪ/</em> vs. <em>thigh /θaɪ/</em></span>
+                <button class="speak-btn" onclick="speak('tie, die, thigh')">🔊 Hear All 3</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Note 5 -->
+      <div class="note-card">
+        <button class="note-header" onclick="toggleNote(this)">
+          <span style="display:flex; align-items:center; gap:10px;">
+            <span class="note-num" style="background:var(--mint-bg); color:var(--mint-tx);">5</span>
+            <span>Lax, Guttural Initial <span class="ipa">g</span> (<span class="ipa">/ɣ/</span> vs. Stop <span class="ipa">/ɡ/</span>)</span>
+          </span>
+          <span class="chev">▾</span>
+        </button>
+        <div class="note-body">
+          <div class="note-layout">
+            <div class="cartoon-box">
+              <svg width="140" height="105" viewBox="0 0 140 105" aria-label="Cute pastel frog for crisp voiced stop /g/">
+                <circle cx="70" cy="54" r="42" fill="#e6f7f1"/>
+                <!-- cute frog -->
+                <circle cx="52" cy="42" r="10" fill="#a8e6cf" stroke="#1b6b54" stroke-width="2"/>
+                <circle cx="88" cy="42" r="10" fill="#a8e6cf" stroke="#1b6b54" stroke-width="2"/>
+                <circle cx="52" cy="42" r="4" fill="#2d3142"/>
+                <circle cx="88" cy="42" r="4" fill="#2d3142"/>
+                <ellipse cx="70" cy="64" rx="28" ry="19" fill="#a8e6cf" stroke="#1b6b54" stroke-width="2"/>
+                <path d="M58 66 Q70 74 82 66" fill="none" stroke="#1b6b54" stroke-width="2.5" stroke-linecap="round"/>
+                <text x="70" y="95" text-anchor="middle" font-size="10" font-weight="800" fill="#1b6b54">Firm seal like /k/!</text>
+              </svg>
+              <span class="cartoon-caption">Crisp /ɡ/, not wavy /ɣ/!</span>
+            </div>
+            <div>
+              <p style="margin-top:0;">
+                <strong>Reading Note:</strong> Vietnamese initial <em>g/gh</em> (<em>gà, gỗ</em>) is a lax velar fricative <span class="ipa">/ɣ/</span> without full tongue-palate closure, giving English words like <em>go</em> or <em>good</em> a breathy, guttural feel.
+              </p>
+              <p style="margin-bottom:0;">
+                <strong>Classroom Tip:</strong> Start from voiceless <span class="ipa">/k/</span> (<em>coat</em>—which Vietnamese learners close firmly), hold that exact tongue seal, and turn on vocal-cord vibration → <em>goat</em>!
+              </p>
+              <div class="pair-bar">
+                <span><strong>Stop Bridge:</strong> <em>coat / goat</em> · <em>cold / gold</em> · <em>class / glass</em></span>
+                <button class="speak-btn" onclick="speakPair('coat', 'goat')">🔊 Compare coat / goat</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2: CONSONANT CLUSTERS -->
+    <section class="section" id="clusters">
+      <div class="section-head">
+        <div>
+          <span class="section-tag tag-peach">Part 2 · Clusters</span>
+          <h2>Consonant Clusters: The "Runaway <em>s</em>" Problem</h2>
+          <p class="section-lead">Vietnamese syllables hold at most one consonant at the start and one at the end—so English clusters love dropping <em>s</em>!</p>
+        </div>
+      </div>
+
+      <!-- Cute Cluster Train Illustration -->
+      <div class="card" style="margin-bottom:16px;">
+        <div class="hero-grid" style="grid-template-columns: 1.1fr 1fr; gap:18px;">
+          <div>
+            <h3 style="margin-top:0;">Why Clusters Feel Crowded</h3>
+            <p style="font-size:0.92rem; margin-bottom:10px;">
+              <strong>Vietnamese Syllable:</strong> <span class="ipa">(C₁)(w)V(C₂)</span> — max 1 onset consonant (+ optional glide /w/) and 1 unreleased coda.
+            </p>
+            <p style="font-size:0.92rem; margin-bottom:0;">
+              <strong>English Syllable:</strong> <span class="ipa">(C₁)(C₂)(C₃)V(C₁)(C₂)(C₃)(C₄)</span> — up to 3 onset consonants (<em>street</em>) and 4 coda consonants (<em>texts</em>)!
+            </p>
+          </div>
+          <!-- Cute Pastel Train SVG -->
+          <div class="cartoon-box" style="padding:12px;">
+            <svg width="340" height="110" viewBox="0 0 340 110" aria-label="Cute consonant cluster train keeping the S car">
+              <!-- track -->
+              <line x1="10" y1="92" x2="330" y2="92" stroke="#d8cfc4" stroke-width="4" stroke-linecap="round"/>
+              <!-- Car 1: ab -->
+              <rect x="18" y="38" width="66" height="44" rx="12" fill="#e8f4fd" stroke="#bae0f7" stroke-width="2"/>
+              <text x="51" y="65" text-anchor="middle" font-size="15" font-weight="900" fill="#1e6091">ab</text>
+              <circle cx="34" cy="86" r="7" fill="#646b7f"/><circle cx="68" cy="86" r="7" fill="#646b7f"/>
+              <!-- Link -->
+              <line x1="84" y1="62" x2="98" y2="62" stroke="#646b7f" stroke-width="3"/>
+              <!-- Car 2: S! (highlighted) -->
+              <rect x="98" y="28" width="52" height="54" rx="14" fill="#fef8e2" stroke="#e6be53" stroke-width="2.5"/>
+              <text x="124" y="62" text-anchor="middle" font-size="20" font-weight="900" fill="#8c6514">s</text>
+              <text x="124" y="20" text-anchor="middle" font-size="10" font-weight="800" fill="#a84a20">Don't drop me!</text>
+              <circle cx="112" cy="86" r="7" fill="#646b7f"/><circle cx="136" cy="86" r="7" fill="#646b7f"/>
+              <!-- Link -->
+              <line x1="150" y1="62" x2="164" y2="62" stroke="#646b7f" stroke-width="3"/>
+              <!-- Car 3: tract -->
+              <rect x="164" y="38" width="84" height="44" rx="12" fill="#e6f7f1" stroke="#b6e8d7" stroke-width="2"/>
+              <text x="206" y="65" text-anchor="middle" font-size="15" font-weight="900" fill="#1b6b54">tract</text>
+              <circle cx="182" cy="86" r="7" fill="#646b7f"/><circle cx="230" cy="86" r="7" fill="#646b7f"/>
+              <!-- Car 4: final -s caboose -->
+              <line x1="248" y1="62" x2="262" y2="62" stroke="#646b7f" stroke-width="3"/>
+              <rect x="262" y="34" width="58" height="48" rx="12" fill="#ffeef2" stroke="#ffc9d6" stroke-width="2"/>
+              <text x="291" y="63" text-anchor="middle" font-size="16" font-weight="900" fill="#a63452">+s</text>
+              <text x="291" y="24" text-anchor="middle" font-size="10" font-weight="800" fill="#a63452">Plural / 3rd sg</text>
+              <circle cx="277" cy="86" r="7" fill="#646b7f"/><circle cx="305" cy="86" r="7" fill="#646b7f"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="callout c-rose" style="margin-top:0;">
+            <div class="callout-title">1. Omitting Inter-Consonantal <em>s</em></div>
+            <p>Textbook examples: <em>'abtrak'</em> for <strong>abstract</strong>; <em>'kaptn'</em> for <strong>capstan</strong>. When <span class="ipa">/s/</span> sits between stops/consonants, learners frequently swallow it.</p>
+          </div>
+          <ul style="margin:0; padding-left:18px; font-size:0.93rem; line-height:1.95;">
+            <li><strong>abstract</strong> <span class="ipa">/ˈæb.strækt/</span> → <em>'abtrak'</em> <button class="speak-btn" onclick="speak('abstract')">🔊</button></li>
+            <li><strong>capstan</strong> <span class="ipa">/ˈkæp.stən/</span> → <em>'kaptn'</em> <button class="speak-btn" onclick="speak('capstan')">🔊</button></li>
+            <li><strong>extra</strong> <span class="ipa">/ˈek.strə/</span> → <em>'ek-tra'</em> <button class="speak-btn" onclick="speak('extra')">🔊</button></li>
+            <li><strong>explain</strong> <span class="ipa">/ɪkˈspleɪn/</span> → <em>'ik-plain'</em> <button class="speak-btn" onclick="speak('explain')">🔊</button></li>
+            <li><strong>desktop</strong> <span class="ipa">/ˈdesk.tɒp/</span> → <em>'dek-top'</em> <button class="speak-btn" onclick="speak('desktop')">🔊</button></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="callout c-butter" style="margin-top:0;">
+            <div class="callout-title">2. Omitting Final <em>-s</em> After a Consonant</div>
+            <p>Dropping final <em>-s</em> is persistent and erases key grammar signals (plural nouns, 3rd-person singular verbs, and possessives)!</p>
+          </div>
+          <ul style="margin:0; padding-left:18px; font-size:0.93rem; line-height:1.95;">
+            <li><strong>Plural:</strong> <em>two books</em> <span class="ipa">/bʊks/</span>, <em>three cats</em> <span class="ipa">/kæts/</span> <button class="speak-btn" onclick="speak('two books, three cats')">🔊</button></li>
+            <li><strong>3rd-person singular:</strong> <em>He stops</em> <span class="ipa">/stɒps/</span>, <em>She laughs</em> <span class="ipa">/lɑːfs/</span> <button class="speak-btn" onclick="speak('He stops. She laughs.')">🔊</button></li>
+            <li><strong>Possessive:</strong> <em>Pat's bag</em> <span class="ipa">/pæts/</span> <button class="speak-btn" onclick="speak('Pat\'s bag')">🔊</button></li>
+            <li><strong>Lexical codas:</strong> <em>six</em> <span class="ipa">/sɪks/</span>, <em>next</em> <span class="ipa">/nekst/</span> <button class="speak-btn" onclick="speak('six, next')">🔊</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 3: BIDIRECTIONAL TRANSFER -->
+    <section class="section" id="transfer">
+      <div class="section-head">
+        <div>
+          <span class="section-tag tag-mint">Part 3 · Two-Way Bridge</span>
+          <h2>Bidirectional Transfer: Strengths &amp; Interference (VI ↔ EN)</h2>
+          <p class="section-lead">Use Vietnamese sounds as helpful stepping stones while preventing negative transfer in both directions (VI → EN and EN → VI).</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" onclick="openTab('tab-pos', this)">🌈 Positive Transfer (Advantages)</button>
+        <button class="tab-btn" onclick="openTab('tab-vi-en', this)">⚠️ Negative: VI → EN</button>
+        <button class="tab-btn" onclick="openTab('tab-en-vi', this)">🔄 Reverse: EN → VI</button>
+      </div>
+
+      <div id="tab-pos" class="tab-panel active">
+        <div class="transfer-list">
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-mint">VI "th" /tʰ/ → EN Initial /t/</span>
+            <h4 style="margin:0 0 6px;">Aspirated Bridge (<em>thỏ → tea, ten</em>)</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">
+              Vietnamese already has strong aspiration on <em>th</em> <span class="ipa">/tʰ/</span>! Tell learners to use that exact burst of air for English initial <em>t</em> so <em>ten</em> never sounds like <em>den</em>.
+            </p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-mint">VI "ch" /tɕ/ → EN /tʃ/</span>
+            <h4 style="margin:0 0 6px;">Affricate Helper (<em>cha → chair</em>)</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">
+              Start from Vietnamese <em>ch</em>, then push the lips slightly into a cute rounded shape and release with a crisp puff for English <span class="ipa">/tʃ/</span>.
+            </p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-mint">Northern VI /z/ → EN /z/</span>
+            <h4 style="margin:0 0 6px;">Ready-Made Voiced Fricative (<em>da → zoo</em>)</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">
+              Northern Vietnamese speakers produce clean <span class="ipa">/z/</span> effortlessly—encourage them to carry it into English word endings (<em>is, plays, dogs</em>).
+            </p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-mint">Unreleased [p̚, t̚, k̚] → C₁ in Stop+Stop</span>
+            <h4 style="margin:0 0 6px;">Natural Stop Clusters (<em>football, actor</em>)</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">
+              In English stop+stop pairs (<em>sit down, doctor, apt</em>), the first stop is also unreleased! Vietnamese learners naturally avoid awkward extra vowels here.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-vi-en" class="tab-panel">
+        <div class="transfer-list">
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-rose">VI "t" [t] → EN /t/</span>
+            <h4 style="margin:0 0 6px;">Time sounds like Dime</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Unaspirated VI <em>t</em> confuses native listeners. <strong>Fix:</strong> Tissue-paper puff test + VI <em>th</em> bridge.</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-rose">VI "th" [tʰ] → EN /θ, ð/</span>
+            <h4 style="margin:0 0 6px;">Thank sounds like Tank</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Mapping spelling <em>th</em> to a stop blocks airflow. <strong>Fix:</strong> Visible tongue tip between teeth + continuous air.</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-rose">VI "g" /ɣ/ → EN /ɡ/</span>
+            <h4 style="margin:0 0 6px;">Lax, Guttural "go" &amp; "good"</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Using fricative <span class="ipa">/ɣ/</span> softens English stops. <strong>Fix:</strong> Anchor on firm <span class="ipa">/k/</span> closure (<em>coat → goat</em>).</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-rose">No L1 Clusters → Dropped "s"</span>
+            <h4 style="margin:0 0 6px;">'abtrak', 'kaptn', 'two book'</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Deleting inter-consonantal or final <em>s</em>. <strong>Fix:</strong> Back-chaining + resyllabification (<em>ab + stract</em>).</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-en-vi" class="tab-panel">
+        <div class="callout c-lavender" style="margin-top:0;">
+          <div class="callout-title">🔄 Guarding Against Reverse Transfer (English → Vietnamese)</div>
+          <p>Young bilingual learners or students practicing English intensively may carry English habits back into Vietnamese—blurring minimal pairs and checked tones!</p>
+        </div>
+        <div class="transfer-list">
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-lavender">EN [tʰ] → VI "t"</span>
+            <h4 style="margin:0 0 6px;">"ta" becomes "tha"</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Over-aspirating Vietnamese <em>t</em> turns <em>ta, tôi, tính</em> into <em>tha, thôi, thính</em>. <strong>Fix:</strong> Contrast <em>ta / tha</em> with zero puff on <em>t</em>.</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-lavender">EN Released Codas → VI /p, t, k/</span>
+            <h4 style="margin:0 0 6px;">Exploding "học, tốt, lớp"</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Releasing final stops breaks crisp Vietnamese checked tones (<em>sắc / nặng</em>). <strong>Fix:</strong> Keep Vietnamese codas tightly sealed.</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-lavender">EN Hard [ɡ] → VI "g/gh"</span>
+            <h4 style="margin:0 0 6px;">Choppy "gà, ghế, gặp"</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Replacing smooth velar fricative <span class="ipa">/ɣ/</span> with hard stop <span class="ipa">[ɡ]</span> sounds unnatural. <strong>Fix:</strong> Relax velar contact in Vietnamese.</p>
+          </div>
+          <div class="transfer-item">
+            <span class="transfer-arrow tag-lavender">EN /tʃ/ Lip-Rounding → VI "ch/tr"</span>
+            <h4 style="margin:0 0 6px;">Over-rounded "chờ, trà"</h4>
+            <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Protruding lips on Vietnamese <em>ch</em> distorts L1 quality. <strong>Fix:</strong> Keep lips relaxed for VI <em>ch</em>; round only for EN <span class="ipa">/tʃ, ʃ/</span>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4: INPUT LAB -->
+    <section class="section" id="input">
+      <div class="section-head">
+        <div>
+          <span class="section-tag tag-sky">Part 4 · Input &amp; Noticing</span>
+          <h2>Designing Phonological Input in ELT</h2>
+          <p class="section-lead">Learners need noticeable, meaning-linked <strong>Input</strong> before accurate output becomes automatic.</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:16px;">
+        <div class="card">
+          <h4 style="margin:0 0 6px; color:var(--sky-tx);">🎨 Input Enhancement</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Color-coding easily dropped clusters (inter-consonantal <em>s</em>, final <em>-s</em>) inside stories draws attention without breaking meaning.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 6px; color:var(--lavender-tx);">🔍 Structured Input</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Learners decode meaning from listening cues (1 item vs. 2+ items; <em>time</em> vs. <em>dime</em>) before being pushed to speak.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 6px; color:var(--mint-tx);">🌊 High-Variability Input</h4>
+          <p style="margin:0; font-size:0.9rem; color:var(--text-muted);">Exposing learners to target sounds across initial, medial, and final positions builds robust mental sound categories.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
+          <div>
+            <h3 style="margin:0;">Interactive Enhanced-Input Story</h3>
+            <small style="color:var(--text-muted);">Toggle highlight layers or tap any colored word to inspect its phonetic cue.</small>
+          </div>
+          <button class="btn-primary" onclick="speakPassage()">🔊 Listen to Story</button>
+        </div>
+
+        <div class="tabs" style="margin-bottom:12px;">
+          <button class="tab-btn active" onclick="toggleHighlight('hl-inter-s', this)">🌼 Inter-consonantal <em>s</em></button>
+          <button class="tab-btn active" onclick="toggleHighlight('hl-final-s', this)">🍓 Final <em>-s</em> after C</button>
+          <button class="tab-btn active" onclick="toggleHighlight('hl-th', this)">🍇 <span class="ipa">/θ, ʃ, tʃ/</span></button>
+          <button class="tab-btn active" onclick="toggleHighlight('hl-stops', this)">🌿 Initial <span class="ipa">/t, ɡ, b/</span></button>
+        </div>
+
+        <div id="passage-container" class="passage-box hl-inter-s hl-final-s hl-th hl-stops">
+          On <span class="enh-token" data-cat="th" onclick="inspectWord('Thursday', '/ˈθɜːz.deɪ/', 'Interdental /θ/: gentle tongue tip between teeth + steady air (not VI th /tʰ/).')">Thursday</span>,
+          <span class="enh-token" data-cat="stops" onclick="inspectWord('Tom', '/tɒm/', 'Aspirated initial /t/ [tʰ]: borrow Vietnamese th (thỏ) for a crisp puff!')">Tom</span>
+          <span class="enh-token" data-cat="final-s" onclick="inspectWord('starts', '/stɑːts/', 'Initial st- + final -ts cluster: keep -s to mark 3rd-person singular!')">starts</span>
+          his <span class="enh-token" data-cat="inter-s" onclick="inspectWord('extra', '/ˈek.strə/', 'Inter-consonantal s inside /kstr/: avoid dropping s into ek-tra!')">extra</span>
+          <span class="enh-token" data-cat="th" onclick="inspectWord('shift', '/ʃɪft/', 'Rounded postalveolar /ʃ/ + final cluster -ft.')">shift</span>
+          at the <span class="enh-token" data-cat="inter-s" onclick="inspectWord('desktop', '/ˈdesk.tɒp/', 'Inter-consonantal s inside /skt/: keep /s/ audible before /t/!')">desktop</span>
+          <span class="enh-token" data-cat="th" onclick="inspectWord('shop', '/ʃɒp/', 'Initial /ʃ/ (rounded lips) + gently released final /p/ before pause.')">shop</span>.
+          He <span class="enh-token" data-cat="final-s" onclick="inspectWord('checks', '/tʃeks/', 'Affricate /tʃ/ + final cluster -ks: keep both /k/ and /s/.')">checks</span>
+          two <span class="enh-token" data-cat="inter-s" onclick="inspectWord('abstract', '/ˈæb.strækt/', 'Textbook focus! Keep inter-consonantal s in /bstr/ — avoid abtrak.')">abstract</span>
+          <span class="enh-token" data-cat="final-s" onclick="inspectWord('charts', '/tʃɑːts/', 'Final -ts cluster signals plural meaning (two charts).')">charts</span>,
+          <span class="enh-token" data-cat="inter-s" onclick="inspectWord('explains', '/ɪkˈspleɪnz/', 'Inter-consonantal s inside /kspl/ + voiced final /z/.')">explains</span>
+          the <span class="enh-token" data-cat="inter-s" onclick="inspectWord('capstan', '/ˈkæp.stən/', 'Textbook focus! Keep inter-consonantal s in /pst/ — avoid kaptn.')">capstan</span>
+          <span class="enh-token" data-cat="final-s" onclick="inspectWord('parts', '/pɑːts/', 'Final -ts cluster preserves plural meaning.')">parts</span>,
+          and <span class="enh-token" data-cat="stops" onclick="inspectWord('goes', '/ɡəʊz/', 'Firm velar stop /ɡ/ — avoid lax guttural VI /ɣ/.')">goes</span>
+          home with <span class="enh-token" data-cat="final-s" onclick="inspectWord('books', '/bʊks/', 'Final -ks cluster: avoid dropping -s to book.')">books</span>
+          in his <span class="enh-token" data-cat="stops" onclick="inspectWord('big', '/bɪɡ/', 'Clean initial /b/ (avoid pre-voiced [ɓ]) + crisp final /ɡ/.')">big</span>
+          <span class="enh-token" data-cat="stops" onclick="inspectWord('bag', '/bæɡ/', 'Clean initial /b/ + voiced velar stop /ɡ/.')">bag</span>.
+        </div>
+
+        <div id="enh-inspector" class="enh-inspector">
+          👆 Tap any highlighted word above to hear it and view its phonetic teaching tip.
+        </div>
+      </div>
+
+      <!-- Structured Input Mini-Task -->
+      <div class="card" style="margin-top:16px;">
+        <h3 style="margin-top:0;">🎧 Structured Input Check (Listen for Meaning First)</h3>
+        <div id="structured-input-box" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- PART 5: PRACTICE LAB -->
+    <section class="section" id="practice">
+      <div class="section-head">
+        <div>
+          <span class="section-tag tag-rose">Part 5 · Practice Lab</span>
+          <h2>Interactive Practice Lab</h2>
+          <p class="section-lead">Test your error diagnosis, repair omitted consonants in clusters, and practice back-chaining aloud.</p>
+        </div>
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div class="score-pill" id="global-score">🌟 Score: 0 / 12</div>
+          <button class="btn-soft" onclick="resetPractice()">↺ Reset</button>
+        </div>
+      </div>
+
+      <h3 style="margin-bottom:10px;">Activity A: Transfer Diagnosis Quiz (VI → EN, EN → VI &amp; Positive Transfer)</h3>
+      <div id="quiz-container"></div>
+
+      <div class="card" style="margin-top:20px;">
+        <h3 style="margin-top:0;">Activity B: Rescue the Missing Consonant!</h3>
+        <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0;">Listen to the word, inspect the common omission error, and type the complete English spelling.</p>
+        <div id="cluster-drill-container"></div>
+        <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:6px;">
+          <button class="btn-primary" onclick="checkClusterDrills()">Check Answers</button>
+          <span id="drill-summary" style="font-weight:800;"></span>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
+        <h3 style="margin-top:0;">Activity C: Back-Chaining Aloud Trainer</h3>
+        <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0;">Tap each chunk in order (built backward from the end of the word) and repeat aloud to keep every consonant intact.</p>
+        <div id="backchain-container" class="grid-2"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Applied Linguistics in ELT · English–Vietnamese Contrastive Phonology Study Guide (Adapted from Swan &amp; Smith, 1987)
+    </footer>
+  </main>
+
+  <div id="audio-toast">🔊 <span id="audio-toast-text">Playing...</span></div>
+
+  <script>
+    // Scroll Progress
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const denom = h.scrollHeight - h.clientHeight;
+      const pct = denom > 0 ? (h.scrollTop / denom) * 100 : 0;
+      document.getElementById('scroll-progress').style.width = Math.min(100, Math.max(0, pct)) + '%';
+    });
+
+    // Audio Helper
+    let toastTimer = null;
+    function showAudioToast(label) {
+      const toast = document.getElementById('audio-toast');
+      document.getElementById('audio-toast-text').textContent = label;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2100);
+    }
+
+    function speak(text, rate = 0.88) {
+      showAudioToast(text.length > 34 ? text.slice(0, 34) + '...' : text);
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
+      utter.rate = rate;
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang.startsWith('en-US')) || voices.find(v => v.lang.startsWith('en'));
+      if (enVoice) utter.voice = enVoice;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function speakPair(a, b) {
+      speak(`${a}. ${b}.`, 0.78);
+    }
+
+    // 8 Challenging Consonants
+    const difficultSounds = [
+      {
+        ipa: '/f/', bg: 'var(--sky-bg)', tx: 'var(--sky-tx)',
+        title: 'Voiceless labiodental fricative',
+        desc: 'Closest Vietnamese sound may be bilabial [ɸ] or /p/; teach gentle teeth-on-lip airflow.',
+        examples: ['fan /fæn/', 'coffee /ˈkɒfi/', 'laugh /lɑːf/'], speakText: 'fan, coffee, laugh'
+      },
+      {
+        ipa: '/θ/', bg: 'var(--lavender-bg)', tx: 'var(--lavender-tx)',
+        title: 'Voiceless interdental fricative',
+        desc: 'Absent in Vietnamese; often replaced by aspirated VI "th" /tʰ/ or /s/.',
+        examples: ['think /θɪŋk/', 'three /θriː/', 'bath /bɑːθ/'], speakText: 'think, three, bath'
+      },
+      {
+        ipa: '/ð/', bg: 'var(--rose-bg)', tx: 'var(--rose-tx)',
+        title: 'Voiced interdental fricative',
+        desc: 'Absent in Vietnamese; learners frequently substitute /d/ or /z/.',
+        examples: ['this /ðɪs/', 'mother /ˈmʌðər/', 'breathe /briːð/'], speakText: 'this, mother, breathe'
+      },
+      {
+        ipa: '/z/', bg: 'var(--mint-bg)', tx: 'var(--mint-tx)',
+        title: 'Voiced alveolar fricative',
+        desc: 'Northern VI has /z/ (great advantage!); Southern speakers often use /j/ (zoo → you).',
+        examples: ['zoo /zuː/', 'easy /ˈiːzi/', 'dogs /dɒɡz/'], speakText: 'zoo, easy, dogs'
+      },
+      {
+        ipa: '/ʃ/', bg: 'var(--peach-bg)', tx: 'var(--peach-tx)',
+        title: 'Voiceless postalveolar fricative',
+        desc: 'Often flattened to /s/ (she → see), especially when s/x merge.',
+        examples: ['she /ʃiː/', 'nation /ˈneɪʃn/', 'wash /wɒʃ/'], speakText: 'she, nation, wash'
+      },
+      {
+        ipa: '/ʒ/', bg: 'var(--butter-bg)', tx: 'var(--butter-tx)',
+        title: 'Voiced postalveolar fricative',
+        desc: 'Absent in Vietnamese; learners commonly substitute /z/, /j/, or /dʒ/.',
+        examples: ['measure /ˈmeʒər/', 'vision /ˈvɪʒn/', 'beige /beɪʒ/'], speakText: 'measure, vision, beige'
+      },
+      {
+        ipa: '/tʃ/', bg: 'var(--mint-bg)', tx: 'var(--mint-tx)',
+        title: 'Voiceless postalveolar affricate',
+        desc: 'Vietnamese "ch" /tɕ/ is a great bridge; add lip-rounding & use at word ends too.',
+        examples: ['chair /tʃeər/', 'teacher /ˈtiːtʃər/', 'watch /wɒtʃ/'], speakText: 'chair, teacher, watch'
+      },
+      {
+        ipa: '/dʒ/', bg: 'var(--rose-bg)', tx: 'var(--rose-tx)',
+        title: 'Voiced postalveolar affricate',
+        desc: 'Absent in Vietnamese; often replaced by /z/, /j/, or voiceless /tʃ/.',
+        examples: ['job /dʒɒb/', 'page /peɪdʒ/', 'bridge /brɪdʒ/'], speakText: 'job, page, bridge'
+      }
+    ];
+
+    function renderSoundGrid() {
+      document.getElementById('sound-grid').innerHTML = difficultSounds.map(s => `
+        <div class="sound-card">
+          <div>
+            <div class="sound-head">
+              <span class="sound-badge" style="background:${s.bg}; color:${s.tx};">${s.ipa}</span>
+              <button class="speak-btn" onclick="speak('${s.speakText}')">🔊 Listen</button>
+            </div>
+            <div class="sound-title">${s.title}</div>
+            <p class="sound-desc">${s.desc}</p>
+          </div>
+          <div class="chips">
+            ${s.examples.map(ex => {
+              const word = ex.split(' ')[0];
+              return `<span class="chip" onclick="speak('${word}')">${ex}</span>`;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleNote(btn) {
+      btn.closest('.note-card').classList.toggle('is-collapsed');
+    }
+
+    function openTab(tabId, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      btn.parentElement.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function toggleHighlight(cls, btn) {
+      document.getElementById('passage-container').classList.toggle(cls);
+      btn.classList.toggle('active');
+    }
+
+    function speakPassage() {
+      speak("On Thursday, Tom starts his extra shift at the desktop shop. He checks two abstract charts, explains the capstan parts, and goes home with books in his big bag.", 0.85);
+    }
+
+    function inspectWord(word, ipa, note) {
+      speak(word, 0.82);
+      document.getElementById('enh-inspector').innerHTML = `
+        <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+          <div>
+            <strong style="font-size:1.08rem; color:var(--sky-tx);">${word}</strong>
+            <span class="ipa">${ipa}</span>
+          </div>
+          <button class="speak-btn" onclick="speak('${word}', 0.75)">🔊 Slow</button>
+        </div>
+        <p style="margin:8px 0 0; font-size:0.91rem;">${note}</p>
+      `;
+    }
+
+    // Structured Input
+    const structuredInputItems = [
+      {
+        id: 'si1', audioWord: 'She bought three books.',
+        prompt: 'Listen carefully. Did she buy ONE book or MORE THAN ONE?',
+        options: [{ label: '1 book (singular)', ok: false }, { label: '2+ books (plural -ks cluster)', ok: true }],
+        explain: 'Notice the final /ks/ cluster in "books" /bʊks/. Omitting /s/ turns plural meaning into singular!'
+      },
+      {
+        id: 'si2', audioWord: 'The time is ten.',
+        prompt: 'Listen to the initial consonants. Which pair did you hear?',
+        options: [{ label: 'time / ten (aspirated [tʰ])', ok: true }, { label: 'dime / den (voiced /d/)', ok: false }],
+        explain: 'English initial /t/ uses strong aspiration [tʰ] (just like Vietnamese "th"), keeping "time/ten" distinct from "dime/den".'
+      }
+    ];
+
+    function renderStructuredInput() {
+      document.getElementById('structured-input-box').innerHTML = structuredInputItems.map((item, idx) => `
+        <div class="quiz-card" style="margin-bottom:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+            <strong>Input Task #${idx + 1}</strong>
+            <button class="speak-btn" onclick="speak('${item.audioWord}', 0.84)">🔊 Play Input</button>
+          </div>
+          <p style="font-size:0.9rem; margin:8px 0;">${item.prompt}</p>
+          <div class="quiz-options">
+            ${item.options.map((o, oi) => `<button class="opt-btn" onclick="answerSimple(this, ${idx}, ${oi})">${o.label}</button>`).join('')}
+          </div>
+          <div id="si-fb-${item.id}" class="feedback-box"></div>
+        </div>
+      `).join('');
+    }
+
+    function answerSimple(btn, idx, oi) {
+      const item = structuredInputItems[idx];
+      const isOk = item.options[oi].ok;
+      btn.parentElement.querySelectorAll('.opt-btn').forEach(b => b.disabled = true);
+      btn.classList.add(isOk ? 'correct' : 'wrong');
+      const fb = document.getElementById('si-fb-' + item.id);
+      fb.className = 'feedback-box show ' + (isOk ? 'c-mint' : 'c-rose');
+      fb.innerHTML = (isOk ? '✅ Correct! ' : '❌ Not quite. ') + item.explain;
+    }
+
+    // Practice A: Diagnosis Quiz
+    const quizQuestions = [
+      {
+        q: '1. A learner reads "abstract" as "abtrak" and "capstan" as "kaptn". Which phonological process occurred?',
+        speak: 'abstract, capstan',
+        options: [
+          { text: 'Omission of inter-consonantal /s/ in clusters', ok: true },
+          { text: 'Pre-voicing of bilabial stops', ok: false },
+          { text: 'Lax velar fricative substitution', ok: false }
+        ],
+        fb: 'Spot on! Omitting inter-consonantal s (/bstr/ → /btr/, /pst/ → /pt/) is the most prevalent cluster mistake.'
+      },
+      {
+        q: '2. A learner pronounces English "thank" as "tʰank" (using Vietnamese "th"). Why does this happen?',
+        speak: 'thank, tank',
+        options: [
+          { text: 'Mapping Vietnamese aspirated stop /tʰ/ ("th") onto English fricative /θ/', ok: true },
+          { text: 'Unexploded final stop /k/ transfer', ok: false },
+          { text: 'Northern dialect merger of /s/ and /ʃ/', ok: false }
+        ],
+        fb: 'Right! Shared "th" spelling misleads learners into using Vietnamese stop /tʰ/ instead of interdental fricative /θ/.'
+      },
+      {
+        q: '3. How can a teacher turn Vietnamese "th" /tʰ/ into POSITIVE TRANSFER in an English class?',
+        speak: 'tea, ten, table',
+        options: [
+          { text: 'Use Vietnamese "th" to teach English aspirated initial /t/ (tea, ten, time)', ok: true },
+          { text: 'Use Vietnamese "th" to teach English /ð/ (this, that)', ok: false },
+          { text: 'Use Vietnamese "th" to teach English /z/ (zoo)', ok: false }
+        ],
+        fb: 'Yes! Using Vietnamese "th" [tʰ] for English initial /t/ immediately prevents "ten" from sounding like "den".'
+      },
+      {
+        q: '4. A learner says English "go" and "game" with a breathy, guttural initial sound without full closure. What is the cause?',
+        speak: 'go, game, good',
+        options: [
+          { text: 'Transferring Vietnamese lax velar fricative g/gh (/ɣ/) into English stop /ɡ/', ok: true },
+          { text: 'Pre-voicing bilabial /b/', ok: false },
+          { text: 'Omission of final -s', ok: false }
+        ],
+        fb: 'Exactly! Anchor /ɡ/ on firm /k/ closure (coat → goat) so learners seal the back of the tongue cleanly.'
+      },
+      {
+        q: '5. [Reverse Transfer EN → VI] A bilingual student pronounces Vietnamese "ta" as "tha" and releases final [tʰ] in "tốt". What happened?',
+        options: [
+          { text: 'EN → VI negative transfer of initial aspiration & final stop release', ok: true },
+          { text: 'VI → EN positive transfer of bilabials', ok: false },
+          { text: 'Inter-consonantal s deletion', ok: false }
+        ],
+        fb: 'Correct! Over-applying English aspiration and final release into Vietnamese confuses minimal pairs (ta/tha) and disrupts checked tones.'
+      },
+      {
+        q: '6. Why is omitting final -s after consonants ("books" → "book", "he stops" → "he stop") especially serious?',
+        speak: 'books, stops',
+        options: [
+          { text: 'It erases grammatical meaning (plural, 3rd-person singular, possessive) and persists easily', ok: true },
+          { text: 'It only affects spelling, never spoken comprehension', ok: false },
+          { text: 'Because English syllables cannot end in consonants', ok: false }
+        ],
+        fb: 'Yes! Pair pronunciation practice with Structured Input meaning checks so learners notice the grammatical value of -s.'
+      }
+    ];
+
+    let totalScore = 0;
+    const answeredSet = new Set();
+
+    function updateScore(add) {
+      totalScore += add;
+      document.getElementById('global-score').textContent = `🌟 Score: ${totalScore} / 12`;
+    }
+
+    function renderQuiz() {
+      document.getElementById('quiz-container').innerHTML = quizQuestions.map((q, qi) => `
+        <div class="quiz-card">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
+            <strong>${q.q}</strong>
+            ${q.speak ? `<button class="speak-btn" onclick="speak('${q.speak}')">🔊</button>` : ''}
+          </div>
+          <div class="quiz-options">
+            ${q.options.map((opt, oi) => `<button class="opt-btn" onclick="handleQuiz(${qi}, ${oi}, this)">${opt.text}</button>`).join('')}
+          </div>
+          <div id="qfb-${qi}" class="feedback-box"></div>
+        </div>
+      `).join('');
+    }
+
+    function handleQuiz(qi, oi, btn) {
+      const q = quizQuestions[qi];
+      const opt = q.options[oi];
+      const parent = btn.parentElement;
+      parent.querySelectorAll('.opt-btn').forEach(b => b.disabled = true);
+      btn.classList.add(opt.ok ? 'correct' : 'wrong');
+      if (!opt.ok) {
+        q.options.forEach((o, idx) => {
+          if (o.ok) parent.querySelectorAll('.opt-btn')[idx].classList.add('correct');
+        });
+      }
+      if (!answeredSet.has('q' + qi)) {
+        answeredSet.add('q' + qi);
+        if (opt.ok) updateScore(1);
+      }
+      const fb = document.getElementById('qfb-' + qi);
+      fb.className = 'feedback-box show ' + (opt.ok ? 'c-mint' : 'c-rose');
+      fb.textContent = (opt.ok ? '✅ ' : '💡 ') + q.fb;
+    }
+
+    // Practice B: Cluster Completion
+    const clusterDrills = [
+      { id: 'd1', bad: "'abtrak'", hint: 'Missing inter-consonantal s & final t', answer: 'abstract', speak: 'abstract' },
+      { id: 'd2', bad: "'kaptn'", hint: 'Missing inter-consonantal s (Swan & Smith)', answer: 'capstan', speak: 'capstan' },
+      { id: 'd3', bad: "'ek-tra'", hint: 'Missing inter-consonantal s before tr', answer: 'extra', speak: 'extra' },
+      { id: 'd4', bad: "'dek-top'", hint: 'Missing inter-consonantal s in /skt/', answer: 'desktop', speak: 'desktop' },
+      { id: 'd5', bad: "'two book'", hint: 'Missing post-consonantal plural -s', answer: 'books', speak: 'books' },
+      { id: 'd6', bad: "'she stop'", hint: 'Missing post-consonantal 3rd-person -s', answer: 'stops', speak: 'stops' }
+    ];
+
+    function renderClusterDrills() {
+      document.getElementById('cluster-drill-container').innerHTML = clusterDrills.map((d, i) => `
+        <div class="drill-row">
+          <button class="speak-btn" onclick="speak('${d.speak}', 0.8)">🔊 Word ${i + 1}</button>
+          <span style="min-width:120px;">Error: <strong style="color:var(--rose-tx);">${d.bad}</strong></span>
+          <input class="drill-input" id="${d.id}" type="text" placeholder="Type full word..." autocomplete="off" />
+          <span style="font-size:0.84rem; color:var(--text-muted);">${d.hint}</span>
+          <span id="${d.id}-status" style="font-weight:800;"></span>
+        </div>
+      `).join('');
+    }
+
+    function checkClusterDrills() {
+      let correctCount = 0;
+      clusterDrills.forEach(d => {
+        const input = document.getElementById(d.id);
+        const status = document.getElementById(d.id + '-status');
+        const val = input.value.trim().toLowerCase();
+        input.classList.remove('ok', 'bad');
+        if (val === d.answer) {
+          input.classList.add('ok');
+          status.textContent = '✓ ' + d.answer;
+          status.style.color = 'var(--mint-tx)';
+          correctCount++;
+          if (!answeredSet.has(d.id)) {
+            answeredSet.add(d.id);
+            updateScore(1);
+          }
+        } else {
+          input.classList.add('bad');
+          status.textContent = '✗ Answer: ' + d.answer;
+          status.style.color = 'var(--rose-tx)';
+        }
+      });
+      document.getElementById('drill-summary').textContent = `${correctCount} / ${clusterDrills.length} correct`;
+    }
+
+    // Practice C: Back-chaining
+    const backchains = [
+      {
+        title: 'abstract (/ˈæb.strækt/) — Inter-consonantal /s/',
+        steps: [{ label: '1. tract', say: 'tract' }, { label: '2. stract', say: 'stract' }, { label: '3. ab-stract', say: 'abstract' }]
+      },
+      {
+        title: 'capstan (/ˈkæp.stən/) — Inter-consonantal /s/',
+        steps: [{ label: '1. stan', say: 'stan' }, { label: '2. p-stan', say: 'capstan' }, { label: '3. capstan', say: 'capstan' }]
+      },
+      {
+        title: 'street (/striːt/) — 3-consonant onset str-',
+        steps: [{ label: '1. eet', say: 'eat' }, { label: '2. treet', say: 'treat' }, { label: '3. street', say: 'street' }]
+      },
+      {
+        title: 'texts (/teksts/) — 4-consonant coda -ksts',
+        steps: [{ label: '1. tek', say: 'tech' }, { label: '2. tekst', say: 'text' }, { label: '3. texts', say: 'texts' }]
+      }
+    ];
+
+    function renderBackchains() {
+      document.getElementById('backchain-container').innerHTML = backchains.map(bc => `
+        <div class="quiz-card" style="margin-bottom:0;">
+          <strong>${bc.title}</strong>
+          <div class="chain-steps">
+            ${bc.steps.map((st, si) => `
+              <button class="chain-step" onclick="activateChain(this, '${st.say}')">${st.label} 🔊</button>
+              ${si < bc.steps.length - 1 ? '<span style="color:var(--text-muted);font-weight:800;">→</span>' : ''}
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function activateChain(btn, say) {
+      btn.parentElement.querySelectorAll('.chain-step').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      speak(say, 0.78);
+    }
+
+    function resetPractice() {
+      totalScore = 0;
+      answeredSet.clear();
+      document.getElementById('global-score').textContent = '🌟 Score: 0 / 12';
+      document.getElementById('drill-summary').textContent = '';
+      renderStructuredInput();
+      renderQuiz();
+      renderClusterDrills();
+      renderBackchains();
+    }
+
+    // Init
+    renderSoundGrid();
+    renderStructuredInput();
+    renderQuiz();
+    renderClusterDrills();
+    renderBackchains();
+  </script>
+</body>
+</html>
