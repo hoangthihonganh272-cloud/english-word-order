@@ -1,0 +1,10 @@
+*.ps1
+check_*
+detect_*
+generate_*
+inspect_*
+sample_*
+scan_*
+test_*
+schedule.json
+thoi_khoa_bieu_7A6.png
